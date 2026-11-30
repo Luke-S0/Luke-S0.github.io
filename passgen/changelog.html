@@ -6,6 +6,20 @@ title: Password Generator - Changelog
 <a href="https://github.com/Luke-S0/Password-Generator/releases/latest">Download the latest release</a>
 <br><br>
 <ul style="list-style-type: none;margin: 0px;padding:0px">
+    <li>
+        <code>1.2.0 (29/11/2026)</code>
+        <ul>
+            <li>Redesigned input entry field with box-drawing characters and support for multiple lines</li>
+            <li>Added functionality to regenerate password by pressing enter</li>
+            <li>Handle Ctrl + C to exit without printing traceback and fix for Ctrl + C not working in int input</li>
+            <li>Added automatic screen clearing to hide menus that have already been interacted with</li>
+            <li>Updated password generation UI</li>
+            <li>Moved version and name to globals.py file</li>
+            <li>Moved settings to separate function - this can be called throughout the program now</li>
+            <li>Enforce that at least one character type is selected</li>
+            <li>Enforce a minimum length specific to the number of character types selected</li>
+        </ul>
+    </li>
     <li><code>1.1.0 (11/11/2026)</code> - Code refactoring.</li>
     <li><code>1.0.1 (14/11/2026)</code> - Allow input for password length and character types.</li>
 </ul>
