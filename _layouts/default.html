@@ -30,12 +30,12 @@
           <img src="{{site.logo | relative_url}}" alt="Logo" />
         {% endif %}
 
-        <hr>
-        <ul style="list-style-type: none;margin: 0px;padding:0px">
-            <li><b><a href="/" class="menu-btn">Home</a></b></li>
-            
-            
-        </ul>
+        {% if page.displayMenuBar %}
+          <hr>
+          <ul style="list-style-type: none;margin: 0px;padding:0px">
+              <li><b><a href="/" class="menu-btn">Home</a></b></li>
+          </ul>
+        {% endif %}
         
       </header>
       <section>
