@@ -30,12 +30,13 @@
           <img src="{{site.logo | relative_url}}" alt="Logo" />
         {% endif %}
 
-        {% if page.displayMenuBar %}
+        {% unless page.hideMenuBar %}
           <hr>
           <ul style="list-style-type: none;margin: 0px;padding:0px">
               <li><b><a href="/" class="menu-btn">Home</a></b></li>
+              <li><a href="https://github.com/Luke-S0" class="menu-btn">GitHub</a></li>
           </ul>
-        {% endif %}
+        {% unless %}
         
       </header>
       <section>
@@ -47,6 +48,7 @@
         {% if site.github.is_project_page %}
         <p>This project is maintained by <a href="{{ site.github.owner_url }}">{{ site.github.owner_name }}</a></p>
         {% endif %}
+        <p>Copyright (C) Luke-S0 2026</p>
         <p><small>Hosted on GitHub Pages &mdash; Theme by <a href="https://github.com/orderedlist">orderedlist</a></small></p>
       </footer>
     </div>
