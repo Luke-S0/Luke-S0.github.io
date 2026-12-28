@@ -2,13 +2,11 @@ const mobileMenuButton = document.getElementById("mobile-menu-btn");
 const mobileMenuContainer = document.getElementById("mobile-nav-container");
 
 mobileMenuButton.addEventListener("click", () => {
-    const status = mobileMenuContainer.style.display;
-    if (status === "none") {
-        mobileMenuContainer.style.display = "block"
-        mobileMenuButton.setAttribute("aria-expanded", "true")
+    isHidden = mobileMenuContainer.getAttribute("hidden")
+    if (isHidden) {
+        mobileMenuContainer.removeAttribute("hidden")
     }
-    else if (status === "block") {
-        mobileMenuContainer.style.display = "none"
-        mobileMenuButton.setAttribute("aria-expanded", "false")
+    else {
+        mobileMenuContainer.setAttribute("hidden", "")
     }
 })
