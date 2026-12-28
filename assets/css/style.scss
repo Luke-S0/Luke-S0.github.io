@@ -36,9 +36,25 @@ section {
     padding: 22px;
 }
 
+nav-mobile {
+    display: block;
+}
+
+nav-desktop {
+    display: none;
+}
+
 @media screen and (min-width:960px) {
     section {
         width:480px !important;
+    }
+
+    nav-mobile {
+        display: none;
+    }
+
+    nav-desktop {
+        display: block;
     }
 }
 

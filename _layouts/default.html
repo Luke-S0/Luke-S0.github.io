@@ -32,11 +32,22 @@
 
         {% unless page.hideMenuBar %}
           <hr>
-          <ul style="list-style-type: none;margin: 0px;padding:0px">
-              <li><b><a href="/" class="menu-btn">Home</a></b></li>
-              <li><a href="https://github.com/Luke-S0" class="menu-btn">GitHub</a></li>
-              <li><a href="/scripts" class="menu-btn">JS Scripts</a></li>
-          </ul>
+          <div class="nav-desktop">
+            <ul style="list-style-type: none;margin: 0px;padding:0px">
+                <li><b><a href="/" class="menu-btn">Home</a></b></li>
+                <li><a href="https://github.com/Luke-S0" class="menu-btn">GitHub</a></li>
+                <li><a href="/scripts" class="menu-btn">JS Scripts</a></li>
+            </ul>
+          </div>
+          <div class="nav-mobile">
+            <button id="mobile-menu-btn" class="menu-btn" style="background-color: #048;border-color:#059">&#9776; Menu</button>
+            <ul id="mobile-nav-container" style="list-style-type: none;margin: 0px;padding:0px; display:none">
+                <li><b><a href="/" class="menu-btn">Home</a></b></li>
+                <li><a href="https://github.com/Luke-S0" class="menu-btn">GitHub</a></li>
+                <li><a href="/scripts" class="menu-btn">JS Scripts</a></li>
+            </ul>
+            </details>
+          </div>
         {% endunless %}
         
       </header>
@@ -54,5 +65,6 @@
       </footer>
     </div>
     <script src="{{ "/assets/js/scale.fix.js" | relative_url }}"></script>
+    <script src="./scripts/mobileMenu.js"></script>
   </body>
 </html>
