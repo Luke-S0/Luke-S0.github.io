@@ -36,11 +36,11 @@ section {
     padding: 22px;
 }
 
-nav-mobile {
+.nav-mobile {
     display: block;
 }
 
-nav-desktop {
+.nav-desktop {
     display: none;
 }
 
@@ -49,11 +49,11 @@ nav-desktop {
         width:480px !important;
     }
 
-    nav-mobile {
+    .nav-mobile {
         display: none;
     }
 
-    nav-desktop {
+    .nav-desktop {
         display: block;
     }
 }
