@@ -1,0 +1,25 @@
+name: "Update Copyright Year"
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+jobs:
+  replace-year:
+    name: Replace copyright year
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v4
+      - name: Replace string in file
+        run: |
+          sed -i 's/Copyright (C) Luke-S0 2026/Copyright (C) Luke-S0 2027/' _layouts/default.html
+      - name: Commit changes
+        run: |
+          git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com
+          git config --global user.name "github-actions[bot]"
+          git add .
+          git commit -m "Update copyright year"
+          git push
+  
